@@ -1,0 +1,47 @@
+{
+  "name": "@paypro/testing",
+  "version": "0.1.0",
+  "description": "Testing utilities and mock providers for PayPro",
+  "author": {
+    "name": "Majid Ali",
+    "email": "mughalmajidali101@gmail.com",
+    "url": "https://github.com/majidalimughal"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/majidalimughal/paypro-nestjs.git",
+    "directory": "packages/testing"
+  },
+  "homepage": "https://github.com/majidalimughal/paypro-nestjs",
+  "bugs": "https://github.com/majidalimughal/paypro-nestjs/issues",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean --sourcemap --external @paypro/common",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "jest --runInBand --config ../../jest.config.ts --selectProjects testing",
+    "test:cov": "jest --runInBand --config ../../jest.config.ts --selectProjects testing --coverage"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "sideEffects": false,
+  "peerDependencies": {
+    "@paypro/common": "workspace:*"
+  },
+  "dependencies": {
+    "@paypro/common": "workspace:*"
+  }
+}

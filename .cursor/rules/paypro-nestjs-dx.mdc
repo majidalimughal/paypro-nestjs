@@ -1,0 +1,14 @@
+---
+description: NestJS DX conventions for PayPro modules
+globs: packages/core/**/*.ts,packages/*/src/**/*.module.ts
+alwaysApply: false
+---
+
+# PayPro NestJS DX
+
+- Prefer `forRoot` / `forRootAsync` dynamic modules (Nest ecosystem style).
+- Use DI tokens from `@paypro/common` (`PAYPRO_OPTIONS`, `PAYPRO_PROVIDER`, `PAYPRO_LOGGER`).
+- Expose facade services (`PayProService`, `PaymentsService`, …) that delegate to `PaymentProvider`.
+- Avoid static helper classes; prefer injectable services.
+- Public methods need JSDoc with `@param`, `@returns`, and a short `@example` where useful.
+- Convert `PayProException` → Nest HTTP exceptions at the facade boundary.

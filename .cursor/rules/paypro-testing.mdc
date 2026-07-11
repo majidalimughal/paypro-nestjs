@@ -1,0 +1,13 @@
+---
+description: Testing conventions for PayPro packages
+globs: "**/*.{spec,test}.ts"
+alwaysApply: false
+---
+
+# PayPro testing
+
+- Mock the official SDK client (or port), not raw HTTP.
+- Cover mappers, error mapping, idempotency, and module wiring.
+- Prefer `@paypro/testing` `MockPaymentProvider` in consumer/example tests.
+- Keep coverage high on packages (target ≥90% lines/statements).
+- Do not call live provider APIs in default CI tests.
