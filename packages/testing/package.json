@@ -1,5 +1,5 @@
 {
-  "name": "@paypro/testing",
+  "name": "@sharky095/paypro-testing",
   "version": "0.1.0",
   "description": "Testing utilities and mock providers for PayPro",
   "author": {
@@ -29,7 +29,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsup src/index.ts --format cjs,esm --dts --clean --sourcemap --external @paypro/common",
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean --sourcemap --external @sharky095/paypro-common",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "jest --runInBand --config ../../jest.config.ts --selectProjects testing",
     "test:cov": "jest --runInBand --config ../../jest.config.ts --selectProjects testing --coverage"
@@ -39,9 +39,9 @@
   },
   "sideEffects": false,
   "peerDependencies": {
-    "@paypro/common": "workspace:*"
+    "@sharky095/paypro-common": "workspace:*"
   },
   "dependencies": {
-    "@paypro/common": "workspace:*"
+    "@sharky095/paypro-common": "workspace:*"
   }
 }

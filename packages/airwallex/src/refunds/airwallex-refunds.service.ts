@@ -7,7 +7,7 @@ import {
   type Refund,
   type RefundPort,
   type RequestOptions,
-} from '@paypro/common';
+} from '@sharky095/paypro-common';
 import { AIRWALLEX_CLIENT } from '../airwallex-options';
 import type { AirwallexRequestOptions, AirwallexSdkClient } from '../client/airwallex-sdk.types';
 import { AirwallexErrorMapper } from '../errors/airwallex-error.mapper';

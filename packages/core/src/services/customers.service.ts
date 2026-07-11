@@ -8,7 +8,7 @@ import {
   type PaymentProvider,
   type RequestOptions,
   type UpdateCustomerInput,
-} from '@paypro/common';
+} from '@sharky095/paypro-common';
 import { PayProExceptionMapper } from '../errors/paypro-exception.mapper';
 
 /**
@@ -46,11 +46,7 @@ export class CustomersService {
   /**
    * Updates a customer.
    */
-  async update(
-    id: string,
-    input: UpdateCustomerInput,
-    opts?: RequestOptions,
-  ): Promise<Customer> {
+  async update(id: string, input: UpdateCustomerInput, opts?: RequestOptions): Promise<Customer> {
     try {
       return await this.provider.customers.update(id, input, opts);
     } catch (error) {
@@ -61,10 +57,7 @@ export class CustomersService {
   /**
    * Lists customers.
    */
-  async list(
-    query?: ListCustomersQuery,
-    opts?: RequestOptions,
-  ): Promise<Paginated<Customer>> {
+  async list(query?: ListCustomersQuery, opts?: RequestOptions): Promise<Paginated<Customer>> {
     try {
       return await this.provider.customers.list(query, opts);
     } catch (error) {

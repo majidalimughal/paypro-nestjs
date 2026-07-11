@@ -5,7 +5,7 @@ import {
   PayProProviderException,
   PayProRateLimitException,
   PayProValidationException,
-} from '@paypro/common';
+} from '@sharky095/paypro-common';
 
 interface SdkErrorLike {
   name?: string;

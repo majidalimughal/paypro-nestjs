@@ -68,16 +68,16 @@ importers:
       '@nestjs/platform-express':
         specifier: ^11.1.3
         version: 11.1.28(@nestjs/common@11.1.28(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/core@11.1.28)
-      '@paypro/airwallex':
+      '@sharky095/paypro-airwallex':
         specifier: workspace:*
         version: link:../../packages/airwallex
-      '@paypro/common':
+      '@sharky095/paypro-common':
         specifier: workspace:*
         version: link:../../packages/common
-      '@paypro/core':
+      '@sharky095/paypro-core':
         specifier: workspace:*
         version: link:../../packages/core
-      '@paypro/testing':
+      '@sharky095/paypro-testing':
         specifier: workspace:*
         version: link:../../packages/testing
       reflect-metadata:
@@ -106,7 +106,7 @@ importers:
       '@nestjs/common':
         specifier: ^11.1.3
         version: 11.1.28(reflect-metadata@0.2.2)(rxjs@7.8.2)
-      '@paypro/common':
+      '@sharky095/paypro-common':
         specifier: workspace:*
         version: link:../common
       reflect-metadata:
@@ -120,10 +120,10 @@ importers:
 
   packages/core:
     dependencies:
-      '@paypro/airwallex':
+      '@sharky095/paypro-airwallex':
         specifier: workspace:*
         version: link:../airwallex
-      '@paypro/common':
+      '@sharky095/paypro-common':
         specifier: workspace:*
         version: link:../common
     devDependencies:
@@ -145,7 +145,7 @@ importers:
 
   packages/testing:
     dependencies:
-      '@paypro/common':
+      '@sharky095/paypro-common':
         specifier: workspace:*
         version: link:../common
 

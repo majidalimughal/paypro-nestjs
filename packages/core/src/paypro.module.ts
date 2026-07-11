@@ -1,6 +1,6 @@
 import { DynamicModule, Module, Provider, Type } from '@nestjs/common';
-import { PAYPRO_OPTIONS, PAYPRO_PROVIDER, type PaymentProvider } from '@paypro/common';
-import { AirwallexModule, AirwallexPaymentProvider } from '@paypro/airwallex';
+import { PAYPRO_OPTIONS, PAYPRO_PROVIDER, type PaymentProvider } from '@sharky095/paypro-common';
+import { AirwallexModule, AirwallexPaymentProvider } from '@sharky095/paypro-airwallex';
 import type {
   PayProModuleAsyncOptions,
   PayProModuleOptions,
@@ -46,10 +46,7 @@ export class PayProModule {
       module: PayProModule,
       global: true,
       imports: createProviderImports(options),
-      providers: [
-        { provide: PAYPRO_OPTIONS, useValue: options },
-        ...createCoreProviders(options),
-      ],
+      providers: [{ provide: PAYPRO_OPTIONS, useValue: options }, ...createCoreProviders(options)],
       exports: [...CORE_EXPORTS],
     };
   }

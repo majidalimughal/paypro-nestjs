@@ -10,7 +10,7 @@ import {
   type Payment,
   type PaymentPort,
   type RequestOptions,
-} from '@paypro/common';
+} from '@sharky095/paypro-common';
 import { AIRWALLEX_CLIENT } from '../airwallex-options';
 import type { AirwallexRequestOptions, AirwallexSdkClient } from '../client/airwallex-sdk.types';
 import { AirwallexErrorMapper } from '../errors/airwallex-error.mapper';
@@ -130,10 +130,7 @@ export class AirwallexPaymentsService implements PaymentPort {
   /**
    * Lists payments.
    */
-  async list(
-    query: ListPaymentsQuery = {},
-    opts?: RequestOptions,
-  ): Promise<Paginated<Payment>> {
+  async list(query: ListPaymentsQuery = {}, opts?: RequestOptions): Promise<Paginated<Payment>> {
     return this.execute(opts, async (requestOptions) => {
       const raw = await this.client.paymentAcceptance.paymentIntents.getList(
         {

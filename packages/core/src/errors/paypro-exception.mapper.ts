@@ -12,7 +12,7 @@ import {
   PayProNotFoundException,
   PayProRateLimitException,
   PayProValidationException,
-} from '@paypro/common';
+} from '@sharky095/paypro-common';
 
 /**
  * Converts PayPro domain exceptions into NestJS HTTP exceptions.

@@ -5,7 +5,7 @@ import {
   maskSensitiveData,
   type PayProLogger,
   type PayProLoggingOptions,
-} from '@paypro/common';
+} from '@sharky095/paypro-common';
 import type { PayProModuleOptions } from '../interfaces/paypro-module-options.interface';
 
 /**

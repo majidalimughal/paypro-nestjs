@@ -15,9 +15,10 @@ Steps to reproduce the behavior.
 What you expected to happen.
 
 **Environment**
+
 - Node.js version:
 - NestJS version:
-- `@paypro/*` package versions:
+- `@sharky095/paypro-*` package versions:
 - Provider (airwallex / other):
 
 **Additional context**

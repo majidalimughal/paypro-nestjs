@@ -10,7 +10,7 @@
 
 ## v1.1
 
-- [ ] `@paypro/webhooks` — signature verification, typed events, decorators
+- [ ] `@sharky095/paypro-webhooks` — signature verification, typed events, decorators
 - [ ] Expanded payment method helpers
 - [ ] Swagger/OpenAPI decorators for common DTOs
 
@@ -21,6 +21,6 @@
 
 ## Future providers
 
-- [ ] `@paypro/stripe`
-- [ ] `@paypro/paypal`
+- [ ] `@sharky095/paypro-stripe`
+- [ ] `@sharky095/paypro-paypal`
 - [ ] Additional gateways via the same `PaymentProvider` contract

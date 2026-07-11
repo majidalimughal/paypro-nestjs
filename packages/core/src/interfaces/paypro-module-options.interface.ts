@@ -1,5 +1,5 @@
-import type { PaymentProviderName, PayProLoggingOptions } from '@paypro/common';
-import type { AirwallexModuleOptions } from '@paypro/airwallex';
+import type { PaymentProviderName, PayProLoggingOptions } from '@sharky095/paypro-common';
+import type { AirwallexModuleOptions } from '@sharky095/paypro-airwallex';
 import type { ModuleMetadata, Type } from '@nestjs/common';
 
 /**

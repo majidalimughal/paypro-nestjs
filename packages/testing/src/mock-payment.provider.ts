@@ -18,7 +18,7 @@ import {
   type RefundPort,
   type RequestOptions,
   type UpdateCustomerInput,
-} from '@paypro/common';
+} from '@sharky095/paypro-common';
 
 /**
  * In-memory PaymentProvider for unit tests.

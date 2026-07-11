@@ -6,9 +6,9 @@ alwaysApply: false
 
 # New provider package checklist
 
-When adding `@paypro/<provider>`:
+When adding `@sharky095/paypro-<provider>`:
 
-1. Implement `PaymentProvider`, `PaymentPort`, `CustomerPort`, `RefundPort` from `@paypro/common`.
+1. Implement `PaymentProvider`, `PaymentPort`, `CustomerPort`, `RefundPort` from `@sharky095/paypro-common`.
 2. Add SDK client factory (singleton) and typed options.
 3. Map SDK payloads ↔ domain `Payment` / `Customer` / `Refund`.
 4. Map SDK errors → `PayPro*Exception` (never leak raw SDK errors).

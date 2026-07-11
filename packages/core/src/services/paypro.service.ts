@@ -1,5 +1,5 @@
 import { Inject, Injectable } from '@nestjs/common';
-import { PAYPRO_PROVIDER, type PaymentProvider } from '@paypro/common';
+import { PAYPRO_PROVIDER, type PaymentProvider } from '@sharky095/paypro-common';
 import { CustomersService } from './customers.service';
 import { PaymentsService } from './payments.service';
 import { RefundsService } from './refunds.service';

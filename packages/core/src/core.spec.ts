@@ -12,7 +12,7 @@ import {
   PayProRateLimitException,
   PayProValidationException,
   type PaymentProvider,
-} from '@paypro/common';
+} from '@sharky095/paypro-common';
 import { PayProExceptionMapper } from './errors/paypro-exception.mapper';
 import { PaymentsService } from './services/payments.service';
 import { CustomersService } from './services/customers.service';

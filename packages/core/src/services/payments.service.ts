@@ -10,7 +10,7 @@ import {
   type Payment,
   type PaymentProvider,
   type RequestOptions,
-} from '@paypro/common';
+} from '@sharky095/paypro-common';
 import { PayProExceptionMapper } from '../errors/paypro-exception.mapper';
 import { PayProLoggerService } from '../logging/paypro-logger.service';
 
@@ -60,11 +60,7 @@ export class PaymentsService {
   /**
    * Confirms a payment.
    */
-  async confirm(
-    id: string,
-    input?: ConfirmPaymentInput,
-    opts?: RequestOptions,
-  ): Promise<Payment> {
+  async confirm(id: string, input?: ConfirmPaymentInput, opts?: RequestOptions): Promise<Payment> {
     try {
       return await this.provider.payments.confirm(id, input, opts);
     } catch (error) {
@@ -75,11 +71,7 @@ export class PaymentsService {
   /**
    * Captures an authorized payment.
    */
-  async capture(
-    id: string,
-    input?: CapturePaymentInput,
-    opts?: RequestOptions,
-  ): Promise<Payment> {
+  async capture(id: string, input?: CapturePaymentInput, opts?: RequestOptions): Promise<Payment> {
     try {
       return await this.provider.payments.capture(id, input, opts);
     } catch (error) {
@@ -101,10 +93,7 @@ export class PaymentsService {
   /**
    * Lists payments.
    */
-  async list(
-    query?: ListPaymentsQuery,
-    opts?: RequestOptions,
-  ): Promise<Paginated<Payment>> {
+  async list(query?: ListPaymentsQuery, opts?: RequestOptions): Promise<Paginated<Payment>> {
     try {
       return await this.provider.payments.list(query, opts);
     } catch (error) {

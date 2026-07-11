@@ -1,5 +1,5 @@
 {
-  "name": "@paypro/core",
+  "name": "@sharky095/paypro-core",
   "version": "0.1.0",
   "description": "NestJS core module and facade services for PayPro",
   "author": {
@@ -29,7 +29,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsup src/index.ts --format cjs,esm --dts --clean --sourcemap --external @nestjs/common --external @paypro/common --external @paypro/airwallex",
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean --sourcemap --external @nestjs/common --external @sharky095/paypro-common --external @sharky095/paypro-airwallex",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "jest --runInBand --config ../../jest.config.ts --selectProjects core",
     "test:cov": "jest --runInBand --config ../../jest.config.ts --selectProjects core --coverage"
@@ -40,12 +40,12 @@
   "sideEffects": false,
   "peerDependencies": {
     "@nestjs/common": "^10.0.0 || ^11.0.0",
-    "@paypro/airwallex": "workspace:*",
-    "@paypro/common": "workspace:*"
+    "@sharky095/paypro-airwallex": "workspace:*",
+    "@sharky095/paypro-common": "workspace:*"
   },
   "dependencies": {
-    "@paypro/airwallex": "workspace:*",
-    "@paypro/common": "workspace:*"
+    "@sharky095/paypro-airwallex": "workspace:*",
+    "@sharky095/paypro-common": "workspace:*"
   },
   "devDependencies": {
     "@nestjs/common": "^11.1.3",

@@ -8,7 +8,7 @@ import {
   type Paginated,
   type RequestOptions,
   type UpdateCustomerInput,
-} from '@paypro/common';
+} from '@sharky095/paypro-common';
 import { AIRWALLEX_CLIENT } from '../airwallex-options';
 import type { AirwallexRequestOptions, AirwallexSdkClient } from '../client/airwallex-sdk.types';
 import { AirwallexErrorMapper } from '../errors/airwallex-error.mapper';
@@ -49,11 +49,7 @@ export class AirwallexCustomersService implements CustomerPort {
     });
   }
 
-  async update(
-    id: string,
-    input: UpdateCustomerInput,
-    opts?: RequestOptions,
-  ): Promise<Customer> {
+  async update(id: string, input: UpdateCustomerInput, opts?: RequestOptions): Promise<Customer> {
     return this.execute(opts, async (requestOptions, requestId) => {
       const raw = await this.client.paymentAcceptance.customers.update(
         id,
@@ -71,10 +67,7 @@ export class AirwallexCustomersService implements CustomerPort {
     });
   }
 
-  async list(
-    query: ListCustomersQuery = {},
-    opts?: RequestOptions,
-  ): Promise<Paginated<Customer>> {
+  async list(query: ListCustomersQuery = {}, opts?: RequestOptions): Promise<Paginated<Customer>> {
     return this.execute(opts, async (requestOptions) => {
       const raw = await this.client.paymentAcceptance.customers.getList(
         {

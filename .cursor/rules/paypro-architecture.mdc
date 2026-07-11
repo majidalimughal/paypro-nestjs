@@ -7,14 +7,14 @@ alwaysApply: true
 
 ## Packages
 
-- `@paypro/common` — ports, domain types, exceptions, tokens
-- `@paypro/core` — Nest `PayProModule`, facade services
-- `@paypro/<provider>` — adapter implementing `PaymentProvider`
-- `@paypro/testing` — mocks for consumers
+- `@sharky095/paypro-common` — ports, domain types, exceptions, tokens
+- `@sharky095/paypro-core` — Nest `PayProModule`, facade services
+- `@sharky095/paypro-<provider>` — adapter implementing `PaymentProvider`
+- `@sharky095/paypro-testing` — mocks for consumers
 
 ## Rules
 
-- New gateways = new `@paypro/<provider>` package. Do not fork `@paypro/core`.
+- New gateways = new `@sharky095/paypro-<provider>` package. Do not fork `@sharky095/paypro-core`.
 - Domain models stay in `common`. Official SDKs stay inside the adapter.
 - Public API uses generic names: `Payment`, `create`, `retrieve`, `confirm`, `capture`, `cancel`, `list`.
 - Never expose provider jargon (`Intent`, `Order`, `Charge`) outside adapter mappers.

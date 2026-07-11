@@ -7,7 +7,7 @@ import {
   type PaymentProvider,
   type Refund,
   type RequestOptions,
-} from '@paypro/common';
+} from '@sharky095/paypro-common';
 import { PayProExceptionMapper } from '../errors/paypro-exception.mapper';
 
 /**

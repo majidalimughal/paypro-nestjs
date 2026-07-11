@@ -13,10 +13,10 @@ Thanks for contributing.
 
 - Follow Conventional Commits (`feat:`, `fix:`, `docs:`, …)
 - Keep public APIs provider-agnostic (`Payment`, not Intent/Order/Charge)
-- New gateways belong in `@paypro/<provider>` implementing `PaymentProvider`
+- New gateways belong in `@sharky095/paypro-<provider>` implementing `PaymentProvider`
 - Prefer wrapping official SDKs; avoid raw HTTP unless the SDK lacks an endpoint
 - Add unit tests for mappers, error mapping, and module wiring
-- Do not log secrets; use masking helpers from `@paypro/common`
+- Do not log secrets; use masking helpers from `@sharky095/paypro-common`
 
 ## Pull requests
 

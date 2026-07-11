@@ -1,4 +1,4 @@
-# @paypro/webhooks
+# @sharky095/paypro-webhooks
 
 Webhook verification and event dispatching for PayPro providers.
 

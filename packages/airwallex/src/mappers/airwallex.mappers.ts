@@ -5,7 +5,7 @@ import type {
   PaymentStatus,
   Refund,
   RefundStatus,
-} from '@paypro/common';
+} from '@sharky095/paypro-common';
 
 const PROVIDER = 'airwallex';
 
@@ -21,8 +21,7 @@ export function mapAirwallexPayment(raw: unknown): Payment {
     status: mapPaymentStatus(data.status),
     merchantOrderId: optionalString(data.merchant_order_id),
     customerId: optionalString(data.customer_id),
-    capturedAmount:
-      data.captured_amount === undefined ? undefined : Number(data.captured_amount),
+    capturedAmount: data.captured_amount === undefined ? undefined : Number(data.captured_amount),
     clientSecret: optionalString(data.client_secret),
     descriptor: optionalString(data.descriptor),
     metadata: asStringRecord(data.metadata),

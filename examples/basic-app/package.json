@@ -1,5 +1,5 @@
 {
-  "name": "@paypro/example-basic-app",
+  "name": "@sharky095/paypro-example-basic-app",
   "version": "0.0.0",
   "private": true,
   "scripts": {
@@ -10,10 +10,10 @@
     "@nestjs/common": "^11.1.3",
     "@nestjs/core": "^11.1.3",
     "@nestjs/platform-express": "^11.1.3",
-    "@paypro/common": "workspace:*",
-    "@paypro/core": "workspace:*",
-    "@paypro/airwallex": "workspace:*",
-    "@paypro/testing": "workspace:*",
+    "@sharky095/paypro-common": "workspace:*",
+    "@sharky095/paypro-core": "workspace:*",
+    "@sharky095/paypro-airwallex": "workspace:*",
+    "@sharky095/paypro-testing": "workspace:*",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2"
   },

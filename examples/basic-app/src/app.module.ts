@@ -1,6 +1,6 @@
 import { Module } from '@nestjs/common';
-import { PayProModule } from '@paypro/core';
-import { MockPaymentProvider } from '@paypro/testing';
+import { PayProModule } from '@sharky095/paypro-core';
+import { MockPaymentProvider } from '@sharky095/paypro-testing';
 import { CheckoutController } from './checkout.controller';
 import { CheckoutService } from './checkout.service';
 

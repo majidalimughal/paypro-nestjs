@@ -1,6 +1,6 @@
 import { Injectable } from '@nestjs/common';
-import { PayProService } from '@paypro/core';
-import type { Payment } from '@paypro/common';
+import { PayProService } from '@sharky095/paypro-core';
+import type { Payment } from '@sharky095/paypro-common';
 
 @Injectable()
 export class CheckoutService {

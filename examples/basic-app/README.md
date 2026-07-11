@@ -1,10 +1,10 @@
 # PayPro example — basic NestJS app
 
-Demonstrates `@paypro/core` with `@paypro/testing`'s `MockPaymentProvider`.
+Demonstrates `@sharky095/paypro-core` with `@sharky095/paypro-testing`'s `MockPaymentProvider`.
 
 ```bash
 pnpm install
-pnpm --filter @paypro/example-basic-app start
+pnpm --filter @sharky095/paypro-example-basic-app start
 ```
 
 Then:

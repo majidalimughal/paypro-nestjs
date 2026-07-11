@@ -1,4 +1,4 @@
-# @paypro/core
+# @sharky095/paypro-core
 
 NestJS module and facade services for PayPro.
 

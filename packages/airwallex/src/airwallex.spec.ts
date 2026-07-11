@@ -5,7 +5,7 @@ import {
   PayProProviderException,
   PayProRateLimitException,
   PayProValidationException,
-} from '@paypro/common';
+} from '@sharky095/paypro-common';
 import {
   mapAirwallexCustomer,
   mapAirwallexPaginated,
@@ -59,9 +59,9 @@ describe('AirwallexErrorMapper', () => {
     });
     expect(withDetails.requestId).toBe('req_1');
     expect(withDetails.details).toEqual({ code: 'E1' });
-    expect(
-      AirwallexErrorMapper.toPayProException({ message: 'x', data: 'raw' }).details,
-    ).toEqual({ value: 'raw' });
+    expect(AirwallexErrorMapper.toPayProException({ message: 'x', data: 'raw' }).details).toEqual({
+      value: 'raw',
+    });
   });
 });
 

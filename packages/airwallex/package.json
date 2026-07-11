@@ -1,5 +1,5 @@
 {
-  "name": "@paypro/airwallex",
+  "name": "@sharky095/paypro-airwallex",
   "version": "0.1.0",
   "description": "Airwallex payment provider adapter for PayPro",
   "author": {
@@ -29,7 +29,7 @@
     "dist"
   ],
   "scripts": {
-    "build": "tsup src/index.ts --format cjs,esm --dts --clean --sourcemap --external @nestjs/common --external @paypro/common --external @airwallex/node-sdk",
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean --sourcemap --external @nestjs/common --external @sharky095/paypro-common --external @airwallex/node-sdk",
     "typecheck": "tsc -p tsconfig.json --noEmit",
     "test": "jest --runInBand --config ../../jest.config.ts --selectProjects airwallex",
     "test:cov": "jest --runInBand --config ../../jest.config.ts --selectProjects airwallex --coverage"
@@ -40,14 +40,14 @@
   "sideEffects": false,
   "peerDependencies": {
     "@nestjs/common": "^10.0.0 || ^11.0.0",
-    "@paypro/common": "workspace:*"
+    "@sharky095/paypro-common": "workspace:*"
   },
   "dependencies": {
     "@airwallex/node-sdk": "2.0.0-beta.4"
   },
   "devDependencies": {
     "@nestjs/common": "^11.1.3",
-    "@paypro/common": "workspace:*",
+    "@sharky095/paypro-common": "workspace:*",
     "reflect-metadata": "^0.2.2",
     "rxjs": "^7.8.2"
   }

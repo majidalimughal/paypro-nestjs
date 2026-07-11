@@ -14,10 +14,10 @@ const shared = {
     'airwallex-payment\\.provider\\.ts$',
   ],
   moduleNameMapper: {
-    '^@paypro/common$': path.join(workspaceRoot, 'packages/common/src'),
-    '^@paypro/airwallex$': path.join(workspaceRoot, 'packages/airwallex/src'),
-    '^@paypro/core$': path.join(workspaceRoot, 'packages/core/src'),
-    '^@paypro/testing$': path.join(workspaceRoot, 'packages/testing/src'),
+    '^@sharky095/paypro-common$': path.join(workspaceRoot, 'packages/common/src'),
+    '^@sharky095/paypro-airwallex$': path.join(workspaceRoot, 'packages/airwallex/src'),
+    '^@sharky095/paypro-core$': path.join(workspaceRoot, 'packages/core/src'),
+    '^@sharky095/paypro-testing$': path.join(workspaceRoot, 'packages/testing/src'),
   },
   coverageThreshold: {
     global: {

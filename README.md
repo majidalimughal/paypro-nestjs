@@ -6,26 +6,26 @@ NestJS payment integrations with a provider-agnostic core and first-class Airwal
 
 ## Packages
 
-| Package | Description |
-| --- | --- |
-| `@paypro/common` | Domain types, ports, exceptions, idempotency helpers |
-| `@paypro/core` | `PayProModule`, facade services (`PaymentsService`, …) |
-| `@paypro/airwallex` | Airwallex adapter wrapping `@airwallex/node-sdk` |
-| `@paypro/testing` | `MockPaymentProvider` for unit tests |
+| Package                       | Description                                            |
+| ----------------------------- | ------------------------------------------------------ |
+| `@sharky095/paypro-common`    | Domain types, ports, exceptions, idempotency helpers   |
+| `@sharky095/paypro-core`      | `PayProModule`, facade services (`PaymentsService`, …) |
+| `@sharky095/paypro-airwallex` | Airwallex adapter wrapping `@airwallex/node-sdk`       |
+| `@sharky095/paypro-testing`   | `MockPaymentProvider` for unit tests                   |
 
-Planned: `@paypro/stripe`, `@paypro/paypal`, `@paypro/webhooks`.
+Planned: `@sharky095/paypro-stripe`, `@sharky095/paypro-paypal`, `@sharky095/paypro-webhooks`.
 
 ## Install
 
 ```bash
-pnpm add @paypro/core @paypro/airwallex @paypro/common
+pnpm add @sharky095/paypro-core @sharky095/paypro-airwallex @sharky095/paypro-common
 ```
 
 ## Quickstart
 
 ```ts
 import { Module } from '@nestjs/common';
-import { PayProModule } from '@paypro/core';
+import { PayProModule } from '@sharky095/paypro-core';
 
 @Module({
   imports: [
@@ -64,7 +64,7 @@ Usage (provider-agnostic API — no “intent” jargon):
 
 ```ts
 import { Injectable } from '@nestjs/common';
-import { PayProService } from '@paypro/core';
+import { PayProService } from '@sharky095/paypro-core';
 
 @Injectable()
 export class CheckoutService {
@@ -83,10 +83,10 @@ export class CheckoutService {
 ## Architecture
 
 ```
-App → @paypro/core (facades) → PaymentProvider port → @paypro/<provider> adapter → official SDK
+App → @sharky095/paypro-core (facades) → PaymentProvider port → @sharky095/paypro-<provider> adapter → official SDK
 ```
 
-Domain models (`Payment`, `Customer`, `Refund`) live in `@paypro/common`. Provider SDKs never leak into consumer code.
+Domain models (`Payment`, `Customer`, `Refund`) live in `@sharky095/paypro-common`. Provider SDKs never leak into consumer code.
 
 ## Development
 
